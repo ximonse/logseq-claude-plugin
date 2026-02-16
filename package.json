@@ -1,0 +1,21 @@
+{
+  "name": "logseq-claude",
+  "version": "0.1.0",
+  "description": "Claude AI integration for Logseq",
+  "author": "Simon",
+  "license": "MIT",
+  "main": "index.html",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=iife --platform=browser --target=es2017",
+    "watch": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=iife --platform=browser --target=es2017 --watch"
+  },
+  "logseq": {
+    "id": "logseq-claude",
+    "title": "Claude AI"
+  },
+  "devDependencies": {
+    "@logseq/libs": "^0.0.15",
+    "esbuild": "^0.27.3",
+    "typescript": "^5.3.3"
+  }
+}
